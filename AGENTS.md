@@ -1,4 +1,4 @@
-<!-- verified: 9cd6db9 2026-11-06 -->
+<!-- verified: 1985f7d 2026-12-10 -->
 # BMWflow
 Python package (`flow/`) that integrates FRG flows of KPZ-type models in the NLO/LO approximation, with the two-grids scheme.
 Main author: Liubov Gosteva; GitHub `GregMRR/BMWflowRG`.
@@ -7,7 +7,8 @@ Main author: Liubov Gosteva; GitHub `GregMRR/BMWflowRG`.
 - Tests: `.venv/bin/pytest tests` (scipy, numba, pytest are in `.venv`, not in /usr/bin/python3); one file:
   `.venv/bin/pytest tests/test_splines.py`; another generated module: `--module <file>` (KPZ with f_λ: `--lambda-module <file>`).
 - Docs: `python3 tools/docgen.py reference` (regenerate `docs/reference/`; the pre-commit hook in `.githooks/` runs it),
-  `python3 tools/docgen.py check` (CI: stale reference or broken relative link → exit 1). Site: `/project-docs publish`.
+  `python3 tools/docgen.py check` (CI: stale reference or broken relative link → exit 1).
+  Build the site: `python3 tools/build_docs.py "$(mktemp -d)"` (dependencies in `docs/requirements.txt`).
 
 ## Layout
 - `flow/create.py` - factory: `create(model_name, model_params, "evo1"|"evo2", ...)`; registries `MODELS`, `EVO_TWO`.

@@ -1,4 +1,4 @@
-# docgen config: python3 tools/docgen.py reference | check | html DIR
+# API reference and explicitly selected documentation site files.
 
 [reference]
 # The NumPy code path. The unused Numba/JAX variants (kpz_*func.py, model_kpz_jit.py, maths_utils_numba/jax.py) are left out.
@@ -11,3 +11,29 @@ sources = [
 
 [site]
 title = "BMWflow"
+repository = "GregMRR/BMWflowRG"
+branch = "main"
+pages = [
+  "README.md",
+  "docs/guide/overview.md",
+  "docs/guide/results.md",
+  "docs/guide/numerical-methods.md",
+  "docs/guide/generated-models.md",
+  "docs/guide/adding-a-model.md",
+  "docs/guide/development.md",
+  "docs/STATUS.md",
+  "docs/reference/README.md",
+  "docs/reference/create.md",
+  "docs/reference/evolution.md",
+  "docs/reference/flow_dataclasses.md",
+  "docs/reference/regulator.md",
+  "docs/reference/model_base.md",
+  "docs/reference/model_kpz.md",
+  "docs/reference/model_generated.md",
+  "docs/reference/evolution_two_base.md",
+  "docs/reference/evo2_kpz.md",
+  "docs/reference/grids.md",
+  "docs/reference/splines.md",
+  "docs/reference/maths_utils.md",
+  "docs/reference/file_utils.md",
+]

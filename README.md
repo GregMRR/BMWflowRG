@@ -35,7 +35,7 @@ sys.path.insert(0, str(Path.cwd().parent))   # path of the repository root
 
 ### Quickstart: 1D KPZ, NLO, two grids
 
-Condensed from `usage_examples/KPZ_1D_twogrids.ipynb`:
+Condensed from the [1D KPZ notebook](usage_examples/KPZ_1D_twogrids.ipynb):
 
 ```python
 import numpy as np
@@ -106,13 +106,13 @@ All documentation is in [docs/](docs/README.md):
 
 ---------
 
-#### Author
+## Author
 Liubov Gosteva
 
-#### Licence
+## Licence
 GNU General Public License v3.0: see [LICENSE.md](LICENSE.md).
 
-#### References
+## References
 [1] N. Dupuis, L. Canet, A. Eichhorn, W. Metzner, J.M. Pawlowski, M. Tissier, N. Wschebor, The nonperturbative functional renormalization group and its applications,
 Physics Reports, V.910, p. 1-114 (2021), https://doi.org/10.1016/j.physrep.2021.01.001.
 

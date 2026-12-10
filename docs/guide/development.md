@@ -13,10 +13,20 @@ python -m venv .venv && .venv/bin/pip install -r flow/requirements.txt pytest
 
 ## Documentation
 
-- Markdown is the source. GitHub renders it; a claude.ai artifact renders the same files as one site.
-- `docs/reference/` is generated from the docstrings in `flow/` (NumPy style): never edit it. Edit the docstring, then run
-  `python3 tools/docgen.py reference`. The git pre-commit hook does this for you (enable it once per clone:
-  `git config core.hooksPath .githooks`).
-- `python3 tools/docgen.py check` fails when the reference is stale or a relative link is broken. GitHub Actions runs it on
-  every push (`.github/workflows/docs.yml`).
-- `docs/docgen.toml` lists the source files of the reference.
+The guides use Markdown. The API reference in `docs/reference/` comes from the docstrings in `flow/`. Edit the source and
+run `python3 tools/docgen.py reference` to regenerate the reference. Set `git config core.hooksPath .githooks` to regenerate
+it before each commit. Run `python3 tools/docgen.py check` to check the reference and repository links.
+
+`docs/docgen.toml` lists the reference sources and files selected for the public site.
+
+GitHub Actions checks the generated reference and builds the site. To build it locally, install the documentation
+dependencies in a Python environment, then render the site into an empty directory.
+
+```bash
+python3 -m pip install -r docs/requirements.txt
+python3 tools/build_docs.py "$(mktemp -d)"
+```
+
+Open `index.html` in the output directory. Review the rendered pages and assets before updating the public site.
+GitHub Pages uses GitHub Actions as its source. Set the repository variable `DOCS_PUBLISH` to `true` after the site review
+to allow deployment from `main`.
