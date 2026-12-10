@@ -1,6 +1,8 @@
 # Generated LO and NLO models
 
-[FRGscalarMSR](https://github.com/GregMRR/FRGscalarMSR) derives LO and NLO flow equations symbolically and writes them as a Python module (contract: its `docs/handoff/BMWflow_LO.md`, version 4; version 3 LO modules are still read). `ModelGenerated` integrates any such module; nothing model-specific is coded here:
+[FRGscalarMSR](https://github.com/GregMRR/FRGscalarMSR) derives LO and NLO flow equations symbolically. Its
+[export guide](https://github.com/GregMRR/FRGscalarMSR/blob/main/docs/guide/lo-pipeline.md#5-the-bmwflow-module)
+describes the generated Python module. `ModelGenerated` reads version 4 LO and NLO modules and version 3 LO modules.
 
 ```python
 # In Mathematica: ExportPython[adim, "G" -> alamk^2, "Model" -> "KPZ", "File" -> "eqs/KPZ_LO.py"]
