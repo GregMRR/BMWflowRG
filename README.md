@@ -95,7 +95,7 @@ Notes:
 
 ## Documentation
 
-All documentation is in [docs/](docs/README.md):
+Browse the [documentation site](https://gregmrr.github.io/BMWflowRG/). The [documentation index](docs/README.md) lists the repository pages.
 
 - Guides: [code layout and the two-grids scheme](docs/guide/overview.md), [reading the results](docs/guide/results.md),
   [numerical methods](docs/guide/numerical-methods.md), [generated LO models](docs/guide/generated-models.md),
